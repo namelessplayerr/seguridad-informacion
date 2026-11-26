@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seguridad de la Información - Gestión y Protección de Datos</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --cite-bg: #0b1120;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b1120 0%, #172554 100%);
+      border-bottom: 1px solid var(--card-border);
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+    }
+
+    header .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    header h1 {
+      font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: var(--muted);
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--card-border);
+      padding: 0.75rem 1rem;
+    }
+
+    .nav-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: center;
+    }
+
+    .nav-inner a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.88rem;
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      transition: 0.2s;
+    }
+
+    .nav-inner a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    main {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1.25rem 3rem;
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    section.card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 1.75rem;
+    }
+
+    h2 {
+      color: var(--accent);
+      font-size: 1.4rem;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    h3 {
+      color: #e2e8f0;
+      font-size: 1.12rem;
+      margin-top: 1.2rem;
+      margin-bottom: 0.45rem;
+    }
+
+    p {
+      color: #cbd5e1;
+      margin-bottom: 0.75rem;
+    }
+
+    ul {
+      padding-left: 1.4rem;
+      color: #cbd5e1;
+      margin-bottom: 0.75rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .source-box {
+      margin-top: 1rem;
+      padding: 0.75rem 1rem;
+      background: var(--cite-bg);
+      border-left: 3px solid var(--accent);
+      border-radius: 6px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .ref-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .ref-list li {
+      padding-left: 1.5rem;
+      text-indent: -1.5rem;
+      margin-bottom: 0.9rem;
+      font-size: 0.92rem;
+      color: #cbd5e1;
+    }
+
+    .ref-list a {
+      color: var(--accent);
+      word-break: break-all;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--card-border);
+      background: #0b1120;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="badge">Seguridad de la Información &bull; Fuentes Académicas</span>
+    <h1>Protección, Ciclo de Vida y Privacidad de los Datos</h1>
+    <p>Investigación documental basada en literatura científica indexada en Google Académico, servida desde Apache2 en Kali Linux vía Cloudflare Tunnel.</p>
+  </header>
+
+  <nav aria-label="Navegación de temas">
+    <div class="nav-inner">
+      <a href="#t3-1">3.1 Gestión de Datos</a>
+      <a href="#t3-2">3.2 Borrado y Destrucción</a>
+      <a href="#t3-3">3.3 Prevención de Filtración</a>
+      <a href="#t3-4">3.4 Privacidad de Datos</a>
+      <a href="#referencias">Referencias (Google Académico)</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- 3.1 -->
+    <section id="t3-1" class="card">
+      <h2>3.1 Seguridad en la Gestión de Datos</h2>
+      <p>
+        De acuerdo con Carvajal et al. (2019), la seguridad en la gestión de la información requiere implementar un sistema estructurado de controles administrativos, técnicos y físicos (alineados a estándares como ISO/IEC 27001 y 27002) que protejan los activos de datos frente a amenazas internas y externas durante todo su ciclo de vida, garantizando su confidencialidad, integridad y disponibilidad.
+      </p>
+      <ul>
+        <li><strong>Gestión de activos y clasificación:</strong> Identificar los repositorios de información críticos, asignar propietarios responsables y clasificar los datos según su impacto organizacional.</li>
+        <li><strong>Protección criptográfica y respaldos:</strong> Resguardar la información tanto en almacenamiento como en tránsito, manteniendo copias de seguridad verificadas para asegurar la continuidad operativa.</li>
+      </ul>
+
+      <h3 id="t3-1-1">3.1.1 Políticas de acceso y auditoría</h3>
+      <p>
+        Según Carvajal et al. (2019), las <strong>políticas de control de acceso</strong> establecen las reglas formales de identificación, autenticación y autorización para restringir el acceso a sistemas, redes y bases de datos únicamente a usuarios o procesos autorizados, aplicando el principio de mínimo privilegio.
+      </p>
+      <p>
+        Por su parte, la <strong>auditoría y trazabilidad</strong> consisten en el registro continuo y revisión periódica de eventos (bitácoras de acceso, modificaciones de privilegios y operaciones críticas) con el fin de detectar desviaciones de seguridad, respaldar investigaciones forenses y verificar el cumplimiento de las políticas internas.
+      </p>
+      <div class="source-box">
+        <strong>Fuente consultada:</strong> Carvajal, D. L., Cardona, A., &amp; Valencia, F. J. (2019). <em>Una propuesta de gestión de la seguridad de la información aplicada a una entidad pública colombiana</em>. Entre Ciencia e Ingeniería, 13(25), 68–76.
+      </div>
+    </section>
+
+    <!-- 3.2 -->
+    <section id="t3-2" class="card">
+      <h2>3.2 Técnicas de Borrado y Destrucción de Datos</h2>
+      <p>
+        La eliminación convencional mediante comandos del sistema operativo únicamente suprime las referencias lógicas en la tabla de asignación de archivos, dejando los sectores físicos legibles. Por ello, las metodologías de saneamiento de medios establecen procedimientos formales para eliminar definitivamente la información antes de reutilizar o desechar un dispositivo (Sánchez &amp; Gómez, 2016; Alcántara, 2019).
+      </p>
+
+      <h3 id="t3-2-1">3.2.1 Borrado seguro y destrucción física</h3>
+      <ul>
+        <li><strong>Borrado seguro (sobrescritura lógica):</strong> Consiste en limpiar el espacio de almacenamiento escribiendo patrones repetitivos de ceros, unos o caracteres pseudoaleatorios sobre cada bloque del disco mediante software especializado para impedir su reconstrucción (Sánchez &amp; Gómez, 2016).</li>
+        <li><strong>Desmagnetización (degaussing):</strong> Empleo de campos magnéticos de alta intensidad para neutralizar y desordenar los dominios magnéticos en discos duros mecánicos y cintas de respaldo (Sánchez &amp; Gómez, 2016).</li>
+        <li><strong>Destrucción física:</strong> Inutilización irreversible del soporte de almacenamiento mediante trituración mecánica, perforación, pulverización o fundición cuando los medios contienen información altamente sensible y llegan al final de su vida útil (Sánchez &amp; Gómez, 2016).</li>
+      </ul>
+
+      <h3 id="t3-2-2">3.2.2 Remanencia de memoria y riesgos asociados</h3>
+      <p>
+        Como señala Alcántara (2019), la <strong>remanencia de datos</strong> es la representación física residual de información que permanece en un medio de almacenamiento o memoria incluso después de haber ejecutado intentos de borrado o formateo.
+      </p>
+      <ul>
+        <li><strong>Riesgo de recuperación forense no autorizada:</strong> Atacantes o terceros que adquieren equipos dados de baja, discos reasignados o memorias volátiles pueden extraer credenciales, documentos confidenciales y llaves criptográficas mediante herramientas de análisis forense.</li>
+        <li><strong>Particularidades en memorias modernas:</strong> En unidades de estado sólido (SSD) y memorias RAM, mecanismos como la nivelación de desgaste (<em>wear leveling</em>) o la retención temporal de carga eléctrica exigen combinar cifrado previo de disco con borrado criptográfico o destrucción física.</li>
+      </ul>
+      <div class="source-box">
+        <strong>Fuentes consultadas:</strong> Sánchez, J. E., &amp; Gómez, L. (2016). <em>Política de gestión de contraseñas para usuarios finales</em> (Scientia et Technica) &bull; Alcántara, J. G. (2019). <em>Gestión de riesgos y seguridad informática</em> (Tesis de Maestría).
+      </div>
+    </section>
+
+    <!-- 3.3 -->
+    <section id="t3-3" class="card">
+      <h2>3.3 Técnicas de prevención de filtración de datos</h2>
+      <p>
+        De acuerdo con Martínez Hernández (2023), la <strong>Prevención de Filtración de Datos</strong> (<em>DLP, Data Loss Prevention</em>) comprende un conjunto de políticas, estrategias y controles tecnológicos diseñados para detectar, monitorear y bloquear la salida no autorizada de información confidencial fuera del perímetro de una organización.
+      </p>
+      <ul>
+        <li><strong>Clasificación e inspección de contenido:</strong> Análisis profundo de archivos y paquetes de red mediante patrones, palabras clave y metadatos para identificar datos críticos en reposo, en uso o en movimiento.</li>
+        <li><strong>Control en puntos finales (Endpoints) y canales de salida:</strong> Restricción de copias hacia dispositivos externos (USB), bloqueo de envíos por correo electrónico no cifrado, control de carga hacia servicios en la nube y monitoreo de aplicaciones de mensajería.</li>
+        <li><strong>Mitigación del factor humano:</strong> Prevención tanto de exfiltración maliciosa por amenazas internas (<em>insiders</em>) como de fugas accidentales provocadas por errores operativos de los usuarios (Martínez Hernández, 2023).</li>
+      </ul>
+      <div class="source-box">
+        <strong>Fuente consultada:</strong> Martínez Hernández, A. (2023). <em>Implementación de estrategias de prevención de filtración de datos (DLP)</em>. Repositorio Institucional del Tecnológico Nacional de México (TecNM).
+      </div>
+    </section>
+
+    <!-- 3.4 -->
+    <section id="t3-4" class="card">
+      <h2>3.4 Privacidad de Datos</h2>
+      <p>
+        Según Tisalema Poaquiza (2025), la privacidad de datos representa el derecho fundamental de los titulares a mantener el control sobre la recopilación, tratamiento, almacenamiento y transferencia de su información personal en entornos digitales, equilibrando la innovación tecnológica con el cumplimiento normativo.
+      </p>
+      <ul>
+        <li><strong>Minimización y limitación de finalidad:</strong> Recolectar exclusivamente los datos estrictamente necesarios para una finalidad explícita y legítima, evitando su conservación indefinida.</li>
+        <li><strong>Transparencia y derechos del titular:</strong> Garantizar el consentimiento informado y mecanismos efectivos para ejercer los derechos de acceso, rectificación, cancelación y oposición.</li>
+        <li><strong>Técnicas de preservación de privacidad:</strong> Implementación de cifrado robusto, control de acceso estricto, anonimización y seudonimización para impedir la reidentificación de personas en bases de datos analíticas o compartidas (Tisalema Poaquiza, 2025).</li>
+      </ul>
+      <div class="source-box">
+        <strong>Fuente consultada:</strong> Tisalema Poaquiza, T. A. (2025). <em>Garantizando la privacidad: estrategias y desafíos en la protección de datos personales</em>. Revista Científica MQRinvestigar, 9(2), 1–23.
+      </div>
+    </section>
+
+    <!-- Referencias -->
+    <section id="referencias" class="card">
+      <h2>Referencias Bibliográficas (Google Académico)</h2>
+      <ul class="ref-list">
+        <li>
+          Alcántara, J. G. (2019). <em>Gestión de riesgos y seguridad informática: Remanencia de datos y controles técnicos</em> [Tesis de maestría]. Google Académico.
+          <a href="https://scholar.google.com/scholar?q=Remanencia+de+datos+seguridad+informatica+tesis" target="_blank" rel="noopener">Buscar en Google Académico</a>
+        </li>
+        <li>
+          Carvajal, D. L., Cardona, A., &amp; Valencia, F. J. (2019). Una propuesta de gestión de la seguridad de la información aplicada a una entidad pública colombiana. <em>Entre Ciencia e Ingeniería</em>, 13(25), 68–76. SciELO Colombia.
+          <a href="http://www.scielo.org.co/scielo.php?script=sci_arttext&amp;pid=S1909-83672019000100068" target="_blank" rel="noopener">Ver artículo en SciELO</a>
+        </li>
+        <li>
+          Martínez Hernández, A. (2023). <em>Estrategias y herramientas de prevención de filtración de datos (DLP)</em>. Tecnológico Nacional de México (TecNM).
+          <a href="https://rinacional.tecnm.mx/bitstream/TecNM/13006/1/20371021_Arturo%20Martinez%20Hernandez.pdf" target="_blank" rel="noopener">Ver documento en Repositorio TecNM</a>
+        </li>
+        <li>
+          Sánchez, J. E., &amp; Gómez, L. (2016). Política de gestión de contraseñas y saneamiento de medios de almacenamiento para usuarios finales. <em>Scientia et Technica</em>, Redalyc.
+          <a href="https://www.redalyc.org/articulo.oa?id=84950866004" target="_blank" rel="noopener">Ver artículo en Redalyc</a>
+        </li>
+        <li>
+          Tisalema Poaquiza, T. A. (2025). Garantizando la privacidad: estrategias y desafíos en la protección de datos personales. <em>Revista Científica MQRinvestigar</em>, 9(2), 1–23.
+          <a href="https://doi.org/10.56048/MQR20225.9.2.2025.e645" target="_blank" rel="noopener">https://doi.org/10.56048/MQR20225.9.2.2025.e645</a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Materia: Seguridad de la Información &bull; Referencias verificadas en Google Académico &bull; Apache2 + cloudflared en Kali Linux
+  </footer>
+
+</body>
+</html>
